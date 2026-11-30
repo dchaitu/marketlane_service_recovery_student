@@ -1,0 +1,76 @@
+{
+  "features": [
+    "orders_6m",
+    "days_since_last_order",
+    "never_ordered",
+    "late_deliveries_3m",
+    "late_rate_hist",
+    "tickets_3m",
+    "avg_rating_hist",
+    "has_rating_hist",
+    "sessions_1m",
+    "add_to_cart_3m"
+  ],
+  "binary": [
+    "never_ordered",
+    "has_rating_hist"
+  ],
+  "continuous": {
+    "orders_6m": {
+      "missing_in_train": 0,
+      "fill": 2.3539,
+      "cap_p99": 9.0,
+      "mean": 2.353891,
+      "std": 2.079944
+    },
+    "days_since_last_order": {
+      "missing_in_train": 8443,
+      "fill": 293.0,
+      "cap_p99": 293.0,
+      "mean": 90.36626,
+      "std": 97.349292
+    },
+    "late_deliveries_3m": {
+      "missing_in_train": 0,
+      "fill": 0.2782,
+      "cap_p99": 2.0,
+      "mean": 0.278174,
+      "std": 0.522051
+    },
+    "late_rate_hist": {
+      "missing_in_train": 9249,
+      "fill": 0.2245,
+      "cap_p99": 1.0,
+      "mean": 0.224463,
+      "std": 0.232599
+    },
+    "tickets_3m": {
+      "missing_in_train": 0,
+      "fill": 0.15,
+      "cap_p99": 2.0,
+      "mean": 0.149977,
+      "std": 0.387258
+    },
+    "avg_rating_hist": {
+      "missing_in_train": 14589,
+      "fill": 4.0162,
+      "cap_p99": 5.0,
+      "mean": 4.016211,
+      "std": 0.589369
+    },
+    "sessions_1m": {
+      "missing_in_train": 0,
+      "fill": 1.5338,
+      "cap_p99": 6.0,
+      "mean": 1.533834,
+      "std": 1.39863
+    },
+    "add_to_cart_3m": {
+      "missing_in_train": 0,
+      "fill": 1.4142,
+      "cap_p99": 7.0,
+      "mean": 1.414232,
+      "std": 1.56689
+    }
+  }
+}
