@@ -18,59 +18,59 @@
   "continuous": {
     "orders_6m": {
       "missing_in_train": 0,
-      "fill": 2.3539,
+      "fill": 2.3705,
       "cap_p99": 9.0,
-      "mean": 2.353891,
-      "std": 2.079944
+      "mean": 2.3538907155158917,
+      "std": 2.0799441704222947
     },
     "days_since_last_order": {
       "missing_in_train": 8443,
       "fill": 293.0,
       "cap_p99": 293.0,
-      "mean": 90.36626,
-      "std": 97.349292
+      "mean": 90.36625958979177,
+      "std": 97.34929209595863
     },
     "late_deliveries_3m": {
       "missing_in_train": 0,
-      "fill": 0.2782,
+      "fill": 0.2827,
       "cap_p99": 2.0,
-      "mean": 0.278174,
-      "std": 0.522051
+      "mean": 0.2781744167840927,
+      "std": 0.5220509060344565
     },
     "late_rate_hist": {
       "missing_in_train": 9249,
       "fill": 0.2245,
       "cap_p99": 1.0,
-      "mean": 0.224463,
-      "std": 0.232599
+      "mean": 0.2244628996951442,
+      "std": 0.23259913486185957
     },
     "tickets_3m": {
       "missing_in_train": 0,
-      "fill": 0.15,
+      "fill": 0.1505,
       "cap_p99": 2.0,
-      "mean": 0.149977,
-      "std": 0.387258
+      "mean": 0.14997651479567872,
+      "std": 0.3872584108558479
     },
     "avg_rating_hist": {
       "missing_in_train": 14589,
       "fill": 4.0162,
       "cap_p99": 5.0,
-      "mean": 4.016211,
-      "std": 0.589369
+      "mean": 4.016211280703469,
+      "std": 0.5893685670553492
     },
     "sessions_1m": {
       "missing_in_train": 0,
-      "fill": 1.5338,
+      "fill": 1.5444,
       "cap_p99": 6.0,
-      "mean": 1.533834,
-      "std": 1.39863
+      "mean": 1.5338343510255206,
+      "std": 1.3986301431543955
     },
     "add_to_cart_3m": {
       "missing_in_train": 0,
-      "fill": 1.4142,
+      "fill": 1.4248,
       "cap_p99": 7.0,
-      "mean": 1.414232,
-      "std": 1.56689
+      "mean": 1.4142320338186942,
+      "std": 1.566890267629908
     }
   }
 }
